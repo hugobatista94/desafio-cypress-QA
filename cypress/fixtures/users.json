@@ -1,0 +1,9 @@
+{
+  "standardUser": {
+    "firstName": "Teste",
+    "lastName": "Usuario",
+    "email": "testando@example.com",
+    "password": "Pass@1234",
+    "phone": "5511999999999"
+  }
+}

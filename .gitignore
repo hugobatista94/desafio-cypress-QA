@@ -1,0 +1,14 @@
+node_modules/
+.cypress/
+.cypress_cache/
+coverage/
+dist/
+.env
+*.log
+.DS_Store
+*.tgz
+.vscode/
+.idea/
+cypress/videos/
+cypress/screenshots/
+package-lock.json
