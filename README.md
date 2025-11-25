@@ -30,16 +30,14 @@ npm install
 npx cypress verify
 ```
 
-4. Executar o Cypress na interface gráfica
-Este comando abre a interface gráfica do Cypress:
+4. Executar o Cypress na interface gráfica:
 ```bash
 
 npx cypress open
 npm run cypress:open
 ```
 
-5. Executar o Cypress em modo headless
-Executa os testes em modo headless:
+5. Executar o Cypress em modo headless:
 ```bash
 
 npm run cypress:run
