@@ -80,6 +80,12 @@ npm run cypress:run
 
 ---
 
+| Cenário                                           | Status | Descrição                                                  | Justificativa                                    |
+| ------------------------------------------------- | ------ | ---------------------------------------------------------- | ------------------------------------------------ |
+| **Listar produtos**                               | ✔️     | Verifica se os produtos aparecem ao carregar a página      | Essencial para a jornada de compra               |
+| **Selecionar um produto e adicionar ao carrinho** | ✔️     | Teste completo de escolha, seleção de atributos e carrinho | Fluxo crítico e relacionado à receita do negócio |
+
+
 ## 🧱 Arquitetura do Projeto
 
 ```
